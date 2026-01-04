@@ -1,132 +1,238 @@
 const users = [
-  {
-    name: "Leira Cavia",
-    pic: "https://rebeccalordart.com/wp-content/uploads/2023/12/vr6-6-796x1024.jpg",
-    bio: "Creative fashion photographer"
-  },
-  {
-    name: "Masuma Rahman",
-    pic: "https://images.unsplash.com/photo-1585728748176-455ac5eed962?w=500&auto=format&fit=crop&q=60",
-    bio: "Professional female model and influencer"
-  },
-  {
-    name: "Jonas Jaeken",
-    pic: "https://images.unsplash.com/photo-1620381537141-a7fcc5fc44dd?w=500&auto=format&fit=crop&q=60",
-    bio: "Tech entrepreneur and software developer"
-  },
-  {
-    name: "Lucrezia Curnaldos",
-    pic: "https://images.unsplash.com/photo-1534612368275-e4cfd0f21b2d?w=500&auto=format&fit=crop&q=60",
-    bio: "Smart business consultant"
-  },
-  {
-    name: "Guenifi Ouassim",
-    pic: "https://images.unsplash.com/photo-1720463671506-7da8ab4a7040?w=500&auto=format&fit=crop&q=60",
-    bio: "Fitness coach and personal trainer"
-  },
-  {
-    name: "Viktor Forgacs",
-    pic: "https://images.unsplash.com/photo-1525451350286-a21d5aef139c?w=500&auto=format&fit=crop&q=60",
-    bio: "Creative digital artist"
-  },
-  {
-    name: "Leira Cavia",
-    pic: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&auto=format&fit=crop&q=60",
-    bio: "Lifestyle photographer"
-  },
-  {
-    name: "Masuma Rahman",
-    pic: "https://images.unsplash.com/photo-1554151228-14d9def656e4?w=500&auto=format&fit=crop&q=60",
-    bio: "Fashion and runway model"
-  },
-  {
-    name: "Jonas Jaeken",
-    pic: "https://images.unsplash.com/photo-1767392060677-bb61631f538d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDF8dG93SlpGc2twR2d8fGVufDB8fHx8fA%3D%3D",
-    bio: "Web developer and gamer"
-  },
-  {
-    name: "Lucrezia Curnaldos",
-    pic: "https://images.unsplash.com/photo-1595152772835-219674b2a8a6?w=500&auto=format&fit=crop&q=60",
-    bio: "Marketing strategist"
-  },
-  {
-    name: "Guenifi Ouassim",
-    pic: "https://images.unsplash.com/photo-1767111392706-caf1d604385c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDJ8dG93SlpGc2twR2d8fGVufDB8fHx8fA%3D%3D",
-    bio: "Crossfit trainer and nutrition coach"
-  },
-  {
-    name: "Viktor Forgacs",
-    pic: "https://images.unsplash.com/photo-1552058544-f2b08422138a?w=500&auto=format&fit=crop&q=60",
-    bio: "Digital illustrator and concept artist"
-  },
-  {
-    name: "Ariana Bloom",
-    pic: "https://images.unsplash.com/photo-1520813792240-56fc4a3765a7?q=80&w=687&auto=format&fit=crop",
-    bio: "Lifestyle influencer and traveler"
-  },
-  {
-    name: "Sofia Lane",
-    pic: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop",
-    bio: "Content creator and brand model"
-  },
-  {
-    name: "Mila Hart",
-    pic: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=687&auto=format&fit=crop",
-    bio: "Fashion stylist and blogger"
-  },
-  {
-    name: "Nova Reed",
-    pic: "https://images.unsplash.com/photo-1767328706862-caad99c45ca5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHx0b3BpYy1mZWVkfDEwfHRvd0paRnNrcEdnfHxlbnwwfHx8fHw%3D",
-    bio: "Creative artist and digital designer"
-  }
+    {
+        name: "Jonas Jaeken",
+        pic: "https://images.unsplash.com/photo-1602233158242-3ba0ac4d2167?q=80&w=736&auto=format&fit=crop",
+        bio: "A professional software developer, lives in Morocco",
+        status: "Active"
+    },
+    {
+        name: "Aisha Rahman",
+        pic: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=687&auto=format&fit=crop",
+        bio: "UX designer who loves minimal design and coffee",
+        status: "Inactive"
+    },
+    {
+        name: "Daniel Cooper",
+        pic: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=687&auto=format&fit=crop",
+        bio: "Frontend engineer passionate about animations",
+        status: "Active"
+    },
+    {
+        name: "Lina Morales",
+        pic: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?q=80&w=687&auto=format&fit=crop",
+        bio: "Digital artist and illustrator from Spain",
+        status: "Inactive"
+    },
+    {
+        name: "Ahmed Hassan",
+        pic: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=687&auto=format&fit=crop",
+        bio: "Cyber security analyst and tech blogger",
+        status: "Active"
+    },
+    {
+        name: "Sophia Lee",
+        pic: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=687&auto=format&fit=crop",
+        bio: "Creative content creator and lifestyle vlogger",
+        status: "Inactive"
+    },
+    {
+        name: "Michael Brown",
+        pic: "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=687&auto=format&fit=crop",
+        bio: "Backend developer who enjoys solving complex problems",
+        status: "Active"
+    },
+    {
+        name: "Noura Al-Fayed",
+        pic: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop",
+        bio: "Product manager with a passion for innovation",
+        status: "Inactive"
+    },
+    {
+        name: "Ethan Walker",
+        pic: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=687&auto=format&fit=crop",
+        bio: "Mobile app developer and startup enthusiast",
+        status: "Active"
+    },
+    {
+        name: "Zara Khan",
+        pic: "https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=687&auto=format&fit=crop",
+        bio: "Self-taught programmer and tech community mentor",
+        status: "Inactive"
+    },
+    {
+        name: "Ahmed Hassan",
+        pic: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=687&auto=format&fit=crop",
+        bio: "Cyber security analyst and tech blogger",
+        status: "Inactive"
+    },
+    {
+        name: "Sophia Lee",
+        pic: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=687&auto=format&fit=crop",
+        bio: "Creative content creator and lifestyle vlogger",
+        status: "Active"
+    },
+    {
+        name: "Michael Brown",
+        pic: "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=687&auto=format&fit=crop",
+        bio: "Backend developer who enjoys solving complex problems",
+        status: "Inactive"
+    },
+    {
+        name: "Ahmed Hassan",
+        pic: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=687&auto=format&fit=crop",
+        bio: "Cyber security analyst and tech blogger",
+        status: "Active"
+    },
+    {
+        name: "Sophia Lee",
+        pic: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=687&auto=format&fit=crop",
+        bio: "Creative content creator and lifestyle vlogger",
+        status: "Inactive"
+    },
+    {
+        name: "Michael Brown",
+        pic: "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=687&auto=format&fit=crop",
+        bio: "Backend developer who enjoys solving complex problems",
+        status: "Active"
+    },
+    {
+        name: "Noura Al-Fayed",
+        pic: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop",
+        bio: "Product manager with a passion for innovation",
+        status: "Inactive"
+    },
+    {
+        name: "Ethan Walker",
+        pic: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=687&auto=format&fit=crop",
+        bio: "Mobile app developer and startup enthusiast",
+        status: "Active"
+    },
+    {
+        name: "Zara Khan",
+        pic: "https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=687&auto=format&fit=crop",
+        bio: "Self-taught programmer and tech community mentor",
+        status: "Inactive"
+    },
+    {
+        name: "Ahmed Hassan",
+        pic: "https://images.unsplash.com/photo-1527980965255-d3b416303d12?q=80&w=687&auto=format&fit=crop",
+        bio: "Cyber security analyst and tech blogger",
+        status: "Inactive"
+    },
+    {
+        name: "Sophia Lee",
+        pic: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=687&auto=format&fit=crop",
+        bio: "Creative content creator and lifestyle vlogger",
+        status: "Active"
+    },
+    {
+        name: "Michael Brown",
+        pic: "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?q=80&w=687&auto=format&fit=crop",
+        bio: "Backend developer who enjoys solving complex problems",
+        status: "Inactive"
+    },
+    {
+        name: "Noura Al-Fayed",
+        pic: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=687&auto=format&fit=crop",
+        bio: "Product manager with a passion for innovation",
+        status: "Active"
+    },
+    {
+        name: "Ethan Walker",
+        pic: "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?q=80&w=687&auto=format&fit=crop",
+        bio: "Mobile app developer and startup enthusiast",
+        status: "Inactive"
+    },
+    {
+        name: "Zara Khan",
+        pic: "https://images.unsplash.com/photo-1548142813-c348350df52b?q=80&w=687&auto=format&fit=crop",
+        bio: "Self-taught programmer and tech community mentor",
+        status: "Active"
+    }
 ];
-
 
 function showUsers(arr) {
     arr.forEach(function(user){
-        let cardWrapper = document.querySelector('.cardWrapper');
+       let cardWrapper = document.querySelector(".cardWrapper");
 
-        let card = document.createElement('div');
-        card.classList.add("card");
+       let card = document.createElement("div");
+       card.classList.add("card");
 
-        let img = document.createElement('img');
-        img.src = user.pic;
+       let img = document.createElement("img");
+       img.src = user.pic;
 
-        let blur = document.createElement("div");
-        blur.classList.add('blur');
-        blur.style.backgroundImage = `url(${user.pic})`;
+       let blur = document.createElement("div");
+       blur.classList.add("blur");
+       blur.style.backgroundImage = `url(${user.pic})`;
 
-        let content = document.createElement("div");
-        content.classList.add("content");
-        
-        let h2 = document.createElement("h2");
-        h2.innerText = user.name;
+       let content = document.createElement("div");
+       content.classList.add("content");
 
-        let p = document.createElement("p");
-        p.innerText = user.bio;
+       let h2 = document.createElement("h2");
+       h2.innerText = user.name;
 
-        content.appendChild(h2);
-        content.appendChild(p);
-        
-        card.appendChild(img);
-        card.appendChild(blur);
-        card.appendChild(content);
+       let p = document.createElement("p");
+       p.innerText = user.bio;
 
-        cardWrapper.appendChild(card);
-        
-        document.body.appendChild(cardWrapper);
-    })
+       let span = document.createElement("span");
+       span.innerText = user.status;
+
+       if(user.status === "Active"){
+        span.classList.add("active");
+       }else{
+        span.classList.add("inactive");
+       }
+
+       content.appendChild(h2);
+       content.appendChild(p);
+       content.appendChild(span);
+
+       card.appendChild(img);
+       card.appendChild(blur);
+       card.appendChild(content);
+
+       cardWrapper.appendChild(card);
+    });
 }
-showUsers(users);
 
-let inp = document.querySelector('input');
+let currentStatus = "All";
 
-inp.addEventListener("input", function(){
-  let value = inp.value.toLowerCase();
-  let newusers = users.filter((user)=>{
-    return user.name.toLowerCase().startsWith(inp.value);
-  });
+function filterAndShow() {
+    let cardWrapper = document.querySelector(".cardWrapper");
+    cardWrapper.innerHTML = "";
 
-  document.querySelector(".cardWrapper").innerHTML= "";
-  showUsers(newusers);
-})
+    let searchValue = document.querySelector("input").value.toLowerCase();
+
+    let filteredUsers = users.filter(user => {
+        let statusMatch = (currentStatus === "All") || (user.status === currentStatus);
+        let nameMatch = user.name.toLowerCase().startsWith(searchValue);
+        return statusMatch && nameMatch;
+    });
+
+    if(filteredUsers.length === 0) {
+        cardWrapper.innerHTML = "<h1>⚠️ No Result Found ⚠️</h1>";
+        return;
+    }
+
+    showUsers(filteredUsers);
+}
+filterAndShow();
+
+
+let inp = document.querySelector("input");
+inp.addEventListener("input", filterAndShow);
+
+document.querySelector(".all").addEventListener("click", () => {
+    currentStatus = "All";
+    filterAndShow();
+});
+
+document.querySelector(".active").addEventListener("click", () => {
+    currentStatus = "Active";
+    filterAndShow();
+});
+
+document.querySelector(".inactive").addEventListener("click", () => {
+    currentStatus = "Inactive";
+    filterAndShow();
+});
